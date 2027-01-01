@@ -1,0 +1,6 @@
+{
+  "name": "QuantRebalance Lab",
+  "description": "Transaction-cost-aware portfolio optimization with uncertainty-driven no-trade bands on Indian NSE equities (2010–2026).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
